@@ -1,0 +1,122 @@
+export const categoryQuestions = {
+  1: [
+    "Qual traço da minha personalidade você mais gosta e por quê?",
+    "Qual foi o seu primeiro pensamento sobre mim quando nos vimos pela primeira vez?",
+    "Se você pudesse me descrever em apenas três palavras, quais seriam?",
+    "Qual é o seu maior medo que você raramente compartilha com os outros?",
+    "O que você sente que eu ainda não entendo completamente sobre você?",
+    "Qual é o seu hábito mais peculiar ou engraçado que você acha que eu tolero muito bem?",
+    "Se o seu eu de 10 anos atrás nos visse hoje, o que ele diria sobre nós?",
+    "Qual é a sua linguagem do amor favorita (palavras, atos, presentes, toque, tempo)?",
+    "O que te faz se sentir mais vulnerável diante de mim?",
+    "Qual é o seu maior orgulho na vida pessoal atualmente?"
+  ],
+  2: [
+    "Onde você nos vê daqui a 5 anos? E daqui a 20 anos?",
+    "Qual é o seu maior sonho de vida individual que você deseja que eu te apoie para realizar?",
+    "Qual aventura ou viagem você gostaria de fazer comigo que ainda não planejamos?",
+    "O que significa 'sucesso' para você na nossa vida futura?",
+    "Como você imagina nossa casa ou lar ideal no futuro?",
+    "Se pudéssemos aprender uma habilidade nova juntos este ano, qual seria?",
+    "Qual legado você espera que nós construamos juntos como casal?",
+    "Há algo que você quer realizar antes de envelhecer que podemos planejar hoje?",
+    "Como você gostaria de celebrar nossas conquistas nos próximos anos?",
+    "Quais são as metas mais importantes para nós dois nos próximos 12 meses?"
+  ],
+  3: [
+    "O que te faz se sentir mais atraído(a) fisicamente por mim ultimamente?",
+    "Qual é a sua fantasia romântica ou sexual mais secreta que você gostaria de explorar comigo?",
+    "Como você se sente sobre a frequência e o ritmo da nossa intimidade atualmente?",
+    "O que eu faço na intimidade que te dá mais prazer e que deveríamos repetir mais vezes?",
+    "Como podemos criar um espaço mais seguro para conversarmos sobre nossos desejos sem julgamentos?",
+    "Qual toque físico meu (abraço, beijo, massagem) te traz mais paz imediata?",
+    "Qual é a lembrança mais excitante ou especial que você tem de nós dois?",
+    "O que intimidade emocional significa para você e como ela afeta a nossa conexão física?",
+    "Qual ambiente ou clima ideal acende mais o seu desejo por mim?",
+    "Existe alguma barreira ou medo que você gostaria de superar na nossa vida íntima?"
+  ],
+  4: [
+    "Como você se sente em relação à nossa atual divisão de despesas e responsabilidades financeiras?",
+    "Qual é a sua maior ambição de carreira e como posso te ajudar a alcançá-la?",
+    "O que o dinheiro representa para você: segurança, liberdade, status ou outra coisa?",
+    "Como nós dois lidamos com momentos de estresse financeiro? O que podemos melhorar?",
+    "Se ganhássemos um grande prêmio acumulado amanhã, o que você faria primeiro?",
+    "Como você equilibra o trabalho ou estudos com o tempo dedicado ao nosso relacionamento?",
+    "Qual é o seu maior medo em relação ao futuro financeiro?",
+    "Como você prefere planejar grandes compras (apartamento, carro, viagens importantes)?",
+    "Qual decisão financeira que tomamos juntos você acha que foi a mais acertada?",
+    "De que forma o trabalho de um afeta o humor ou a rotina do outro, e como lidamos com isso?"
+  ],
+  5: [
+    "Quando discordamos, você sente que eu te escuto de verdade? Como posso melhorar?",
+    "Qual é a melhor maneira de eu te abordar quando você está chateado(a) ou estressado(a)?",
+    "Existe algum assunto pendente ou 'difícil' que você gostaria de colocar em pauta de forma leve hoje?",
+    "Como você reage internamente quando sente que eu estou distante ou na defensiva?",
+    "Qual foi a nossa discussão mais difícil que você acha que nos fortaleceu como casal?",
+    "O que eu digo ou faço que te faz sentir invalidado(a) durante um desentendimento?",
+    "Como podemos expressar melhor o nosso descontentamento sem ferir os sentimentos do outro?",
+    "Você acha que perdoamos com facilidade ou guardamos ressentimentos? Como lidar com isso?",
+    "Qual palavra ou gesto pode servir de 'botão de pausa' para acalmar os ânimos numa discussão?",
+    "O que você mais admira na forma como resolvemos problemas juntos?"
+  ],
+  6: [
+    "Qual seria o seu 'dia perfeito' ao meu lado, do amanhecer ao anoitecer?",
+    "Com que frequência você sente que estamos realmente presentes (sem celulares) um para o outro?",
+    "Qual hobby ou atividade nova você gostaria de introduzir na nossa rotina semanal?",
+    "Qual foi o date mais simples, mas extremamente marcante, que já tivemos?",
+    "O que podemos fazer de prático para evitar que o nosso relacionamento caia no piloto automático?",
+    "Se tivéssemos um final de semana inteiro sem compromissos ou telas, o que faríamos?",
+    "Como você se sente após passarmos um tempo de qualidade juntos?",
+    "Qual é a sua forma favorita de relaxar comigo após um dia muito cansativo?",
+    "Qual ritual diário ou semanal nosso você não gostaria de perder por nada?",
+    "Como você descreveria o equilíbrio ideal entre o nosso tempo juntos e o nosso tempo individual?"
+  ],
+  7: [
+    "Como podemos nos apoiar mutuamente a ter hábitos mais saudáveis (alimentação, exercícios, sono)?",
+    "Qual é o seu estado de saúde mental ultimamente e como posso ser um suporte melhor para você?",
+    "Como você avalia o nosso nível de energia e bem-estar físico como casal?",
+    "Se pudéssemos adotar um estilo de vida diferente (ex: morar na praia, no campo, viajar mais), para onde iríamos?",
+    "Como lidamos com as manias ou hábitos diários um do outro que afetam a nossa convivência?",
+    "O que você faz para cuidar de si mesmo que te deixa mais leve e feliz no relacionamento?",
+    "Qual atividade física, esporte ou prática de bem-estar você gostaria de praticar em dupla?",
+    "Como você se sente sobre a nossa rotina atual de descanso e lazer?",
+    "Qual pequena mudança física ou de organização na nossa casa tornaria nossa vida mais harmoniosa?",
+    "Como você lida com a ideia de envelhecer e o cuidado com a saúde a longo prazo?"
+  ],
+  8: [
+    "O que o compromisso de estarmos juntos significa para você hoje em dia?",
+    "Como você define fidelidade e lealdade na nossa relação?",
+    "Em quais momentos você se sente mais respeitado(a) e valorizado(a) por mim?",
+    "Quais são os limites inegociáveis para você no nosso relacionamento?",
+    "Como você sente que a nossa confiança mútua tem evoluído com o passar do tempo?",
+    "O que te dá a certeza de que estamos na mesma página sobre o nosso compromisso?",
+    "Como podemos honrar a individualidade e liberdade um do outro mantendo a nossa união forte?",
+    "O que você sente quando pensa que me escolheu para passar a vida ao seu lado?",
+    "Existe algum hábito meu que você acha desrespeitoso, mesmo que eu faça sem perceber?",
+    "Como você descreve a segurança emocional que sente dentro da nossa relação?"
+  ],
+  9: [
+    "Se eu fosse planejar um date surpresa para você agora, o que não poderia faltar?",
+    "Qual é a sua maior fantasia de aventura espontânea que você toparia fazer de última hora?",
+    "Qual surpresa boba ou presente inesperado eu já te dei que você mais gostou?",
+    "Como você prefere surpresas: grandes eventos planejados ou gestos espontâneos no cotidiano?",
+    "Se fôssemos pegar o carro e dirigir sem rumo agora, para que direção você apontaria?",
+    "Qual comida, doce ou petisco surpresa sempre melhora instantaneamente o seu humor?",
+    "O que representa o espírito de 'aventura' na nossa vida a dois?",
+    "Qual date inusitado (tipo piquenique na sala, escape room, aula de culinária) você adoraria experimentar?",
+    "Como podemos manter viva a surpresa e a espontaneidade mesmo com a rotina corrida?",
+    "Se você pudesse me pedir para fazer qualquer atividade surpresa no próximo final de semana, o que pediria?"
+  ],
+  10: [
+    "Qual é a sua lembrança favorita de quando começamos a namorar?",
+    "Qual obstáculo que superamos juntos você tem mais orgulho de termos vencido?",
+    "Como você acha que nós dois mudamos e amadurecemos desde que nos conhecemos?",
+    "Qual piada interna nossa é a sua favorita e sempre te faz rir?",
+    "Se a nossa história virasse um livro ou filme, qual seria o título e o gênero?",
+    "Qual música, cheiro ou lugar sempre te faz lembrar instantaneamente de mim?",
+    "Em qual momento você percebeu que estava apaixonado(a) por mim de verdade?",
+    "Qual conselho você daria para nós mesmos no início do nosso relacionamento?",
+    "Qual detalhe simples do dia a dia da nossa jornada juntos você mais quer guardar na memória?",
+    "Como a nossa história de amor te inspira a ser uma pessoa melhor a cada dia?"
+  ]
+};
